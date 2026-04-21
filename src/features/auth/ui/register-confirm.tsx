@@ -20,7 +20,7 @@ export function RegisterConfirm({ status, email }: Props) {
 
     return (
         <div className="w-90 mx-auto my-25">
-            <TypographyH1 type="h2" className="mt-4">{t(`${status}.title`)}</TypographyH1>
+            <TypographyH1 className="mt-4">{t(`${status}.title`)}</TypographyH1>
             <p className="font-normal text-sm mt-4">
                 {t(`${status}.description`)} {status === "default" && email}
             </p>

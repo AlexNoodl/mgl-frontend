@@ -152,20 +152,4 @@
     html {
         @apply font-sans;
     }
-
-    @layer components {
-        .text-h1 {
-            @apply font-semibold text-[40px];
-            color: var(--foreground);
-        }
-        .text-h2 {
-            @apply font-semibold text-[32px];
-            color: var(--foreground);
-        }
-        .text-h3 {
-            @apply font-semibold text-[24px];
-            color: var(--foreground);
-        }
-
-    }
 }
