@@ -1,0 +1,14 @@
+export const MIN_PASSWORD_LENGTH = 12
+export const MAX_PASSWORD_LENGTH = 64
+export const MIN_LOGIN_LENGTH = 3
+export const MAX_LOGIN_LENGTH = 30
+export const PASSWORD_PATTERN_ERROR = `Пароль должен быть от ${MIN_PASSWORD_LENGTH} до ${MAX_PASSWORD_LENGTH} символов`
+export const LOGIN_ERROR = "Такой логин уже существует"
+export const LOGIN_PATTERN_ERROR = `Логин должен быть от ${MIN_LOGIN_LENGTH} до ${MAX_LOGIN_LENGTH} символов`
+export const EMAIL_ERROR = "Такой email уже существует"
+export const EMAIL_PATTERN_ERROR = "Недопустимый формат"
+export const CONFIRM_PATTERN_ERROR = "Пароли не совпадают"
+export const AUTH_ERROR = "Неверный логин или пароль"
+export const PASSWORD_TOOLTIP_TITLE = ""
+export const PASSWORD_TOOLTIP_DESCRIPTION = ""
+export const PASSWORD_EXAMPLE = "ржавый-лифт-поет-в-3-ночи"
